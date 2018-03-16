@@ -1,0 +1,32 @@
+|_. Date |_. Temps (h) |_. Objectif |_. Activité |
+|  |=. *31* | *Total* | |
+| *Sem. 11* |=. *6.5* | *Sous-total* | |
+| 15.03.2018 |=. 2.5 | Speed Metadrive Game | Première version de l'algorithme de gestion de la vitesse. <ul><li>Ajustement de la vitesse selon la frappe au clavier et le temps total du trajet</li><li>Décélération linéaire de la vitesse</li></ul> |
+| 14.03.2018 |=. 0.5 | Scrapping | Mise au propre du code |
+| 13.03.2018 |=. 1 | Scrapping | Recherche d'un moyen de récupérer des images SV de meilleure qualité <ul><li>            "Limites d'utilisation de Google Street View Image API":https://developers.google.com/maps/documentation/streetview/usage-limits?hl=FR</li></ul> |
+| 13.03.2018 |=. 0.5 | Séance | 3ème séance de travail avec M. Grünenwald <ul><li>Validation des commandes de dance pad</li><li>Présentation du code et recherches du scrappin</li><li>Présentation du code et recherches du jeu</li><li>Discussion sur les prochaines étapes du projet</li></ul> |
+| 13.03.2018 |=. 2 | Scrapping | <ul><li>Ajout de paramètres à l'appel de la commande et récupération de l'image StreetView manuellement via "urllib":https://docs.python.org/3/howto/urllib2.html.</li><li>Le problème de la taille maximale de l'image récupérée en 640x640 est toujours présent.</li><li>Recherches sur une autre façon de récupérer les images...</li></ul> |
+| *Sem. 10* |=. *6.5* | *Sous-total* | |
+| 07.03.2018 |=. 1.5 | Game | Première version du jeu avec un simple enchaînement des vues en alternant les pressions sur les touches K et L. Utilisation du package Pygame. |
+| 06.03.2018 |=. 0.5 | Administration | Email de propositions d'achat pour un dance pad. |
+| 06.03.2018 |=. 3 | Scrapping | Création du script de scrapping python à partir d'un fichier .gpx |
+| 06.03.2018 |=. 0.5 | Séance | 2ème séance de travail avec M. Grünenwald <ul><li>Présentation des recherches sur les DancePad</li><li>Prochaines étapes du projet</li></ul> |
+| 06.03.2018 |=. 1 | Recherches DancePad | Recherche d'un site proposant des dances pad de qualité livrables sous peu de temps. <ul><li>"Entreprise polonaise fabricant des DancePad":http://maty-taneczne.pl/</li></ul> Très peu de résultats livrables en Suisse et de bonne qualité... |
+| *Sem. 9* |=. *9* | *Sous-total* | |
+| 02.03.2018 |=. 0.5 | Arch. Projet | Mise en places des environnements virtuels python et des dossiers de travail pour les deux parties du projet. |
+| 27.02.2018 |=. 2 | Séance| <ul><li>Rédaction du PV de la séance du jour</li><li>Organisation du Drive</li></ul> |
+| 27.02.2018 |=. 1.5 | Séance| <ul><li>Séance de travail avec M. Grünenwald et Swann Thommen</li><li>Première session Skype avec Tibor Udvari</li><li>Voir PV sur Drive pour plus de détails</li></ul> |
+| 27.02.2018 |=. 1 | Séance | 1ère séance de travail avec M. Grünenwald <ul><li>Passage en revue du cahier des charges et du planning</li><li>Présentation des découvertes de la semaine</li><li>Organisation générale du projet</li></ul> |
+| 27.02.2018 |=. 0.5 | Administration | Lecture et consultation des liens de l'email de Manuel Schmalstieg |
+| 26.02.2018 |=. 1 | Controllers | <ul><li>Recherches sur les possibilités d'utiliser un Dance pad</li><li>"Pydance":https://icculus.org/pyddr/ : Jeu Python utilisant des dances pad</li><li>"Python Package Inputs":https://pypi.python.org/pypi/inputs : Support Python pour périphériques variés (souris, gamepad, clavier, ...)</li><li>Recherches sur d'éventuels autres périphériques de contôle</li></ul> |
+| 26.02.2018 |=. 1.5 | Administration | <ul><li>Mise à jour du cahier des charges selon commentaires</li><li>Organisation horaires séance hebdo.</li><li>Préparation séance</li><li>Ajout de liens au journal de travail</li></ul> |
+| 26.02.2018 |=. 1 | Administration | <ul><li>Mise à jour du cahier des charges selon commentaires</li><li>Organisation horaires séance hebdo.</li><li>Préparation séance</li></ul> |
+| *Sem. 8* |=. *9* | *Sous-total* | |
+| 24.02.2018 |=. 0.5 | Administration | Email, Dropbox, Drive, Wiki, Lecture PVs, ... |
+| 24.02.2018 |=. 0.5 | Mise en place du Git | <ul><li>Création du projet</li><li>Création du wiki</li><li>Mise en place du journal de travail</li></ul> |
+| 24.02.2018 |=. 1.5 | Cahier des charges | Réalisation du cahier des charges |
+| 24.02.2018 |=. 1 | Planification | Affinement de la planification précédemment établie |
+| 22.02.2018 |=. 1 | Planification | Mise au point d'une planification de manière grossière |
+| 20.02.2018 |=. 2 | Recherches Scraping SV | Suite des recherches sur le scraping : <ul><li>"Maps to GPX":https://mapstogpx.com/ : Transformation d'un itinéraire Gmap en GPX</li><li>"Google Maps Streetview Player":http://www.brianfolts.com/driver/ : Application permettant de transformer un fichier GPX en une animation avec les panoramas</li><li>"Exemple d'animation perso. avec cet outil":http://www.brianfolts.com/driver/#origin=Rue+des+Pervenches+41%2C+2800+Del%C3%A9mont&destination=Cit%C3%A9+des+Microtechniques+3%2C+2900+Porrentruy&advanced=on&fps=10&travelmode=DRIVING&rn=Pour+aller+%C3%A0+l'%C3%A9cole&exportWidth=512&exportHeight=512</li><li>"API Google Streetview Python":https://pypi.python.org/pypi/google-streetview</li></ul> |
+| 20.02.2018 |=. 1.5 | Séance | Première rencontre avec les membres du projet, mise au point générale : <ul><li>Objectifs du projet</li><li>Interaction (controller) avec l'utilisateur</li><li>Emplacement et installation du stand au NIFFF</li><li>Dates limites</li><li>Aspects du gameplay</li><li>Récupération des panoramas</li></ul> |
+| 19.02.2018 |=. 1 | Recherches Scraping SV | Recherches sur les possibilités existantes pour récupérer les panoramas SV de manière automatisée sur un trajet en deux points A et B |

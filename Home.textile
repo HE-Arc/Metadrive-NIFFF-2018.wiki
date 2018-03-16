@@ -1,0 +1,14 @@
+Depuis 2010, la HE-Arc présente chaque année une création multimédia au NIFFF (Neuchâtel International Fantastic Film Festival) "www.nifff.ch":http://www.nifff.ch/site/fr/accueil.
+
+Ces installations interactives sont le fruit de la collaboration entre un étudiant, lors de son travail de Bachelor, et un artiste confirmé. Le travail montre au public du festival comment les compétences de pointe de l’école peuvent s'appliquer à des domaines très variés. Suite au succès de ces collaborations, le NIFFF et HE-Arc souhaitent pérenniser l'opération.
+
+L'objectif de ce projet est de développer une application qui pilotera une installation multimédia interactive conçue par Manuel Schmalstieg et présentée au public du NIFFF en juillet 2018.
+
+Il s'agira de reconstituer un trajet montré dans un film fantastique réputé à partir d'images extraites de Google Street View et de proposer aux utilisateurs de parcourir ce trajet dans le but de trouver de quel film il provient.
+
+*Merci de vous rendre sur la page [[Cahier des charges]] de ce Wiki pour de plus amples précisions sur ce projet*
+
+
+
+
+
