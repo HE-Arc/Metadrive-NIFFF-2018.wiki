@@ -1,5 +1,9 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *31* | *Total* | |
+|  |=. *35* | *Total* | |
+| *Sem. 12* |=. *4* | *Sous-total* | |
+| 20.03.2018 |=. 0.5 | Administratif | Rédaction du PV de la séance. |
+| 20.03.2018 |=. 1.5 | Séance | 4ème séance de travail, avec M. Grünenwald et Swann Thommen<ul><li>Démonstration</li><li>Format des images</li><li>Algo de vitesse</li><li>Etc.</li></ul> Voir PV sur Drive pour plus de détails |
+| 20.03.2018 |=. 2 | Scrapping | Recherches pour récupérer des images en résolution supérieure à 640x640. Tous les services Google reposent sur cette même limite. Google Earth permet d'enregistrer des images de StreetView jusqu'à 4k, mais ce n'est pas automatisable pour un trajet... |
 | *Sem. 11* |=. *6.5* | *Sous-total* | |
 | 15.03.2018 |=. 2.5 | Speed Metadrive Game | Première version de l'algorithme de gestion de la vitesse. <ul><li>Ajustement de la vitesse selon la frappe au clavier et le temps total du trajet</li><li>Décélération linéaire de la vitesse</li></ul> |
 | 14.03.2018 |=. 0.5 | Scrapping | Mise au propre du code |
