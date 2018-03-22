@@ -1,6 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *35* | *Total* | |
-| *Sem. 12* |=. *4* | *Sous-total* | |
+|  |=. *37.5* | *Total* | |
+| *Sem. 12* |=. *6.5* | *Sous-total* | |
+| 20.03.2018 |=. 2.5 | Game| Adaptation de l'algorithme de vitesse (voir "commit":https://github.com/HE-Arc/Metadrive-NIFFF-2018/commit/4c114ef8213a85edfa080735a5fbc5b3338d324c)  et premiers test avec le package "pyaudio":http://people.csail.mit.edu/hubert/pyaudio/docs/ permettant de gérer des sons. |
 | 20.03.2018 |=. 0.5 | Administratif | Rédaction du PV de la séance. |
 | 20.03.2018 |=. 1.5 | Séance | 4ème séance de travail, avec M. Grünenwald et Swann Thommen<ul><li>Démonstration</li><li>Format des images</li><li>Algo de vitesse</li><li>Etc.</li></ul> Voir PV sur Drive pour plus de détails |
 | 20.03.2018 |=. 2 | Scrapping | Recherches pour récupérer des images en résolution supérieure à 640x640. Tous les services Google reposent sur cette même limite. Google Earth permet d'enregistrer des images de StreetView jusqu'à 4k, mais ce n'est pas automatisable pour un trajet... |
