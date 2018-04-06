@@ -1,5 +1,10 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *37.5* | *Total* | |
+|  |=. *41* | *Total* | |
+| *Sem. 14* |=. *0.5* | *Sous-total* | |
+| 06.04.2018 |=. 0.5 | Administratif | Mise à jour du journal de travail (propre) et des répertoires de travail, avancement du projet, etc. |
+| *Sem. 13* |=. *3* | *Sous-total* | |
+| 27.03.2018 |=. 1 | Séance | 5ème séance de travail avec M. Grünenwald<ul><li>Démonstration</li><li>Agrandissement des images et flou</li><li>Nouvel Algo de vitesse</li><li>Etc.</li></ul> |
+| 27.03.2018 |=. 2 | Scrapper | Adaptation du scrapper pour redimensionner et crop et les images. Un flou est également appliqué avant de les sauver. Tests avec divers paramètres et recherches pour appliquer des filtres aux images. |
 | *Sem. 12* |=. *6.5* | *Sous-total* | |
 | 20.03.2018 |=. 2.5 | Game| Adaptation de l'algorithme de vitesse (voir "commit":https://github.com/HE-Arc/Metadrive-NIFFF-2018/commit/4c114ef8213a85edfa080735a5fbc5b3338d324c)  et premiers test avec le package "pyaudio":http://people.csail.mit.edu/hubert/pyaudio/docs/ permettant de gérer des sons. |
 | 20.03.2018 |=. 0.5 | Administratif | Rédaction du PV de la séance. |
