@@ -1,6 +1,6 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
 |  |=. *43.5* | *Total* | |
-| *Sem. 15* |=. *3* | *Sous-total* | |
+| *Sem. 15* |=. *2.5* | *Sous-total* | |
 | 10.04.2018 |=. 2.25 | Metadrive Game| Ajout de la compatibilité au dancepad. <ul><li>Tentative avec "inputs":https://pypi.python.org/pypi/inputs , mais erreurs d'exécution</li><li>Deuxième solution fonctionnelle avec "pygame joystick":https://www.pygame.org/docs/ref/joystick.html</li></ul> |
 | 10.04.2018 |=. 0.25 | Séance | 6ème séance de travail avec M. Grünenwald <ul><li>Planification des semaines à venir</li></ul> Voir PV sur Drive pour plus de détails |
 | *Sem. 14* |=. *0.5* | *Sous-total* | |
