@@ -1,5 +1,8 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *45.5* | *Total* | |
+|  |=. *47* | *Total* | |
+| *Sem. 16* |=. *1.5* | *Sous-total* | |
+| 17.03.2018 |=. 1 | Administration | <ul><li>Email et Doodle pour l'organisation d'une séance de travail en mai</li><li>Spécifications des PC pour le NIFFF</li></ul> |
+| 17.04.2018 |=. 0.5 | Séance | 7ème séance de travail avec M. Grunenwald <ul><li>Point sur les dancepads</li>Tests sur grandes TV<li></li><li>Organisation de la séance avec Manuel et Swann</li><li>Spécifications des PC portables utilisés au NIFFF</li></ul> Voir PV sur Drive pour plus de détails |
 | *Sem. 15* |=. *4.5* | *Sous-total* | |
 | 11.04.2018 |=. 2 | Metadrive Game | <ul><li>Recherche sur les différentes façons de designer le compteur de vitesse</li><li>Mise à jour du code selon les reviews de @greut</li><li>Jeu utilisable avec et sans tapis de danse</li></ul> |
 | 10.04.2018 |=. 2.25 | Metadrive Game| Ajout de la compatibilité au dancepad. <ul><li>Tentative avec "inputs":https://pypi.python.org/pypi/inputs , mais erreurs d'exécution</li><li>Deuxième solution fonctionnelle avec "pygame joystick":https://www.pygame.org/docs/ref/joystick.html</li></ul> |
