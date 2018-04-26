@@ -1,6 +1,11 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *47* | *Total* | |
-| *Sem. 16* |=. *1.5* | *Sous-total* | |
+|  |=. *49* | *Total* | |
+| *Sem. 17* |=. *1.25* | *Sous-total* | |
+| 26.04.2018 |=. 1 | Tests Écran| Test des images sur une TV Samsung 50" afin de voir si les images n'apparaissent pas trop "moches". 
+*Conclusion :* Avec une distance d'une mètre minimum entre l'écran et le joueur ainsi que l'application d'un flou sur l'image, la qualité n'est pas si dérangeante en considérant cet aspect comme faisant partie de l'expérience du jeu. |
+| 24.04.2018 |=. 0.25 | Administratif | Organisation des prochaines séances |
+| *Sem. 16* |=. *2.25* | *Sous-total* | |
+| 19.04.2018 |=. 0.75 | Administratif | Organisation des prochaines séances |
 | 17.03.2018 |=. 1 | Administration | <ul><li>Email et Doodle pour l'organisation d'une séance de travail en mai</li><li>Spécifications des PC pour le NIFFF</li></ul> |
 | 17.04.2018 |=. 0.5 | Séance | 7ème séance de travail avec M. Grunenwald <ul><li>Point sur les dancepads</li>Tests sur grandes TV<li></li><li>Organisation de la séance avec Manuel et Swann</li><li>Spécifications des PC portables utilisés au NIFFF</li></ul> Voir PV sur Drive pour plus de détails |
 | *Sem. 15* |=. *4.5* | *Sous-total* | |
