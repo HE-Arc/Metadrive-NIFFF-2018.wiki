@@ -1,5 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *49* | *Total* | |
+|  |=. *50* | *Total* | |
+| *Sem. 18* |=. *1* | *Sous-total* | |
+| 03.05.2018 |=. 1 | Administratif | <ul><li>Organisation des points à aborder lors de la séance Skype.</li><li>Séance Skype avec @TiborUdvari concernant l'avancement du projet.</li></ul> |
 | *Sem. 17* |=. *1.25* | *Sous-total* | |
 | 26.04.2018 |=. 1 | Tests Écran| Test des images sur une TV Samsung 50" afin de voir si les images n'apparaissent pas trop "moches". 
 *Conclusion :* Avec une distance d'une mètre minimum entre l'écran et le joueur ainsi que l'application d'un flou sur l'image, la qualité n'est pas si dérangeante en considérant cet aspect comme faisant partie de l'expérience du jeu. |
