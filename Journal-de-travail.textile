@@ -1,6 +1,8 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *59.5* | *Total* | |
+|  |=. *69.5* | *Total* | |
 | *Sem. 21* |=. *9.5* | *Sous-total* | |
+| 24.05.2018 |=. 10 | Metadrive | <ul><li>Création d'une barre de progression indiquant la position dans le niveau</li><li>Création d'un cadran de vitesse avec aiguille pour la vitesse courante et aiguille pour la vitesse à venir</li><li>Amélioration/Correction de l'accélération/décélération et modification de la boucle pour avoir un rafraichissement du cadran plus fluide.</li></ul> |
+| 23.05.2018 |=. 1 | HUD | Étude des possibilités pour faire du dessin avec Pygame |
 | 23.05.2018 |=. 3 | Administratif | <ul><li>Création du PV de la séance du matin</li><li>Mise à jour de la planification</li><li>Récupération et installation d'un écran vertical Full HD pour simuler une TV</li><li>Mise à jour du journal de travail</li></ul> |
 | 23.05.2018 |=. 2 | Administratif | Séance de travail avec M.Grunenwald, M. Monti et Swann.<ul><li>Différents points ont été abordés afin d'orienter le mieux possible la suite du développement.</li><li>Pour les détails, voir le PV de la séance disponible sur le Drive en commun.</li></ul> |
 | 22.05.2018 |=. 2 | Administratif | Installation du dancepad et d'une télévision pour la démonstration. Tests du programme et ajustements. |
