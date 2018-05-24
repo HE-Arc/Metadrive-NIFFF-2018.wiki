@@ -1,6 +1,8 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *69.5* | *Total* | |
-| *Sem. 21* |=. *9.5* | *Sous-total* | |
+|  |=. *78* | *Total* | |
+| *Sem. 21* |=. *28* | *Sous-total* | |
+| 25.05.2018 |=. 1 | Scrapping | Étude sur la position d'un des parcours de film et récupération des images. Tests du programme sur le nouveau parcours. |
+| 25.05.2018 |=. 7.5 | Metadrive | <ul><li>Mise en place d'un système de niveau et d'indices (classes)</li><li>Une zone d'indice a été ajoutée dans le cadran de vitesse, permettant une fois une certaine vitesse atteinte d'activer un indice</li><li>Affichage des séquences de sous-titres quand un indice est activé</li></ul> |
 | 24.05.2018 |=. 10 | Metadrive | <ul><li>Création d'une barre de progression indiquant la position dans le niveau</li><li>Création d'un cadran de vitesse avec aiguille pour la vitesse courante et aiguille pour la vitesse à venir</li><li>Amélioration/Correction de l'accélération/décélération et modification de la boucle pour avoir un rafraichissement du cadran plus fluide.</li></ul> |
 | 23.05.2018 |=. 1 | HUD | Étude des possibilités pour faire du dessin avec Pygame |
 | 23.05.2018 |=. 3 | Administratif | <ul><li>Création du PV de la séance du matin</li><li>Mise à jour de la planification</li><li>Récupération et installation d'un écran vertical Full HD pour simuler une TV</li><li>Mise à jour du journal de travail</li></ul> |
