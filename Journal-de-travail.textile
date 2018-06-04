@@ -1,6 +1,8 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *120.5* | *Total* | |
-| *Sem. 22* |=. *34.5* | *Sous-total* | |
+|  |=. *124.5* | *Total* | |
+| *Sem. 22* |=. *38.5* | *Sous-total* | |
+| 01.06.2018 |=. 4 | Metadrive | Séance de travail avec Manuel. Pour plus de détails voir le PV.<ul><li>Tests sur TV qui sera utilisée -> la qualité est OK, mais voir s'il est possible d'avoir de meilleures images.</li><li>Ajout de nouveau sous-titres</li><li>Ajout d'un nouveau trajet</li><li>Affichage du temps et de la distance restante dans un niveau.</li><li>Nouvelle idée pour le flow : une fois la démo lancée, elle revient au menu au bout d'un temps déterminé, si un utilisateur joue entre temps, le prochain niveau sera lancé à la suite.</li></ul> |
+| 31.05.2018 |=. 2 | Rapport| <ul><li>Lecture des documents concernant le TB et le rapport sur la forge.</li><li>Création du document du rapport avec arborescence des titres</li></ul> |
 | 01.06.2018 |=. 4 | Metadrive | <ul><li>Installation de la TV suivie de quelques tests.</li><li>Mise en place d'un système de transition entre les états du programme afin de ne pas avoir de coupoures trop brusques.</li></ul> |
 | 31.05.2018 |=. 2 | Rapport| <ul><li>Lecture des documents concernant le TB et le rapport sur la forge.</li><li>Création du document du rapport avec arborescence des titres</li></ul> |
 | 31.05.2018 |=. 4 | Metadrive | <ul><li>Ajout de commentaires et Pydoc</li><li>Lecture des règles "Pycodestyle (pep8)":https://www.python.org/dev/peps/pep-0008/</li><li>Application des règles aux fichiers python</li><li>Vérification de la possibilité de démarrage automatique après mise sous tension depuis le BIOS avec les portables fournis par l'école (Dell Latitude E5570). Selon la "documentation":http://www.dell.com/support/manuals/ch/de/chbsdt1/latitude-e5570-laptop/latitudee5570_pub/power-management-screen-options?guid=guid-b9d4fd27-938b-4256-b436-7f6e484492a5&lang=en-us sous "AC Behaviour" il semblerait possible d'utiliser cette fonctionnalité</li></ul> |
