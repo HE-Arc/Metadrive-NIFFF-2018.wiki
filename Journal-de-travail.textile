@@ -1,7 +1,10 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *135.5* | *Total* | |
-| *Sem. 23* |=. *11* | *Sous-total* | |
-| 05.06.2018 |=. 4 | Administratif| <ul><li>Liste des tâches avec pondération sur la priorité et estimation du temps</li><li>Résumé écrit de la situation au niveau du jeu</li><li>Liste de questions à compléter pour Manuel et Swann afin d'avoir plus de clarté sur les points restés en suspens.</li></ul> |
+|  |=. *142.5* | *Total* | |
+| *Sem. 23* |=. *18* | *Sous-total* | |
+| 06.06.2018 |=. 4 | Metadrive| <ul><li>Mise en place d'un nouveau script python de scrapping basé sur l'utilisation de Selenium avec PhantomJS</li><li>PhantomJS est déprécié, il serait mieux d'utiliser directement Chrome en mode headless : "plus d'infos":https://intoli.com/blog/running-selenium-with-headless-chrome/</li><li>Le nouveau script est fonctionnel. Il est plus lent que le premier travaillant avec l'API, mais les images ont une meilleure qualité.</li><li>Le changement de qualité n'est pas toujours flagrant, car la qualité varie nativement dans Streetview selon les parcours.</li></ul> |
+| 06.06.2018 |=. 3 | Administratif| <ul><li>Création des documents Google Sheets et Google Docs pour la liste des tâches et les Questions&Réflexions</li><li>Finalisation des documents</li><li>Envoie d'un email aux personnes concernées par les documents</li></ul> |
+| 05.06.2018 |=. 1 | Metadrive| <ul><li>Recherches sur la possibilité d'utiliser PhantomJS de manière à pouvoir récupérer des images de meilleures qualité depuis StreetView (max. 640x640 via l'API)</li><li>Il serait possible d'utiliser PhantomJS en python via Selenium : "plus d'infos":https://stackoverflow.com/questions/13287490/is-there-a-way-to-use-phantomjs-in-python</li></ul> |
+| 05.06.2018 |=. 3 | Administratif| <ul><li>Liste des tâches avec pondération sur la priorité et estimation du temps</li><li>Résumé écrit de la situation au niveau du jeu</li><li>Liste de questions à compléter pour Manuel et Swann afin d'avoir plus de clarté sur les points restés en suspens.</li></ul> |
 | 05.06.2018 |=. 1.5 | Administratif| Séance de travail M. Grunenwald. <ul><li>Passage en revue de la progression du projet</li><li>Planification des séances et tâches à venir</li><li>Récupération des laptops</li></ul> |
 | 05.06.2018 |=. 2.5 | Metadrive | <ul><li>Tests de mappage vitesse-dancepad sur vitesse-image et rendu sur cadran</li><li>Correction de TOTO-magick-number</li><li>Liste des tâches à effectuer</li></ul> |
 | *Sem. 22* |=. *38.5* | *Sous-total* | |
