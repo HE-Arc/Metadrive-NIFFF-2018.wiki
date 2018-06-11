@@ -1,5 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *163* | *Total* | |
+|  |=. *170.5* | *Total* | |
+| *Sem. 24* |=. *7.5* | *Sous-total* | |
+| 11.06.2018 |=. 7.5 | Metadrive | <ul><li>Passage d'une partie des variables en constantes, car celles-ci étaient initialisées au début et jamais modifiées.<li>Séparation du fichier <i>metadrive.py</i> en plusieurs. Les classes ont été séparées et un fichier contenant les fonctions utilitaires a également été créé.</li><li>Correction du système d'accélération : L'accélération et la décélération ont maintenant des valeurs fixes et ne changent plus selon la différence de vitesse. Ce changement apporte plus de réalisme.</li><li>Diminution du temps global de réponse qui était de 1 seconde et qui est maintenant placé à 0.3 secondes. Ce nombre peut désormais être modifié à souhait, mais il vaut mieux ne pas descendre trop bas (durée des ticks de boucle). Ce changement rend le gameplay beaucoup plus dynamique et intéressant.</li></ul> |
 | *Sem. 23* |=. *35.5* | *Sous-total* | |
 | 08.06.2018 |=. 2 | Metadrive | <ul><li>Affichage du nom du niveau chargé durant la transition</li><li>Affichage d'un texte spécifique en mode démo.</li><li>Les indices s'activent maintenant dès l'entrée dans la zone d'indice.</li></ul> |
 | 08.06.2018 |=. 6 | Depl. + Tests| <ul><li>Récupération d'un des laptops qui sera utilisé au festival</li><li>Installation et configuration du laptop (Git, Python, ...)</li><li>Désactivation du login du PC et activation du démarrage quand connecté au secteur.</li><li>Ajout d'un système de logs pour récupérer des informations sur l'usage CPU et RAM</li><li>Test du programme pendant 2.5h avec logs => Pas de problèmes à première vue</li></ul> |
