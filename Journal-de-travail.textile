@@ -1,6 +1,8 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *178.5* | *Total* | |
-| *Sem. 24* |=. *15.5* | *Sous-total* | |
+|  |=. *186* | *Total* | |
+| *Sem. 24* |=. *23* | *Sous-total* | |
+| 13.06.2018 |=. 5.5 | Lecture | Lecture du livre "Clean Code" par Robert Cecil Martin. |
+| 13.06.2018 |=. 1.5 | Metadrive | <ul><li>Renommage de certaines variables</li><li>Mise en place d'une difficulté dynamique. Lorsque la moyenne de la vitesse image des N dernières secondes atteint un certain seuil, la vitesse de frappe maximum augmente. Ceci permet d'augmenter graduellement la difficulté lorsque l'on est bon et permet de donner continuellement du challenge.</li></ul> |
 | 12.06.2018 |=. 5.5 | Metadrive | <ul><li>Scrapping sur un autre laptop pour gagner du temps</li><li>Mise en place du défilement du texte du mode démo</li><li>Recherches sur les lieux des tracés restants et tests de scrapping</li><li>Test global de l'installation et de son fonctionnement.</li></ul> |
 | 12.06.2018 |=. 1 | Administratif | <ul><li>Emails et organisation pour la suite du travail.</li></ul> |
 | 12.06.2018 |=. 1.5 | Administratif | Séance de travail avec M.Grunenwald<ul><li>Présentation des tâches effectuées</li><li>Planification des tâches suivantes</li><li>Test du programme : il pourrait être intéressant d'ajouter une difficulté dynamique.</li></ul> |
