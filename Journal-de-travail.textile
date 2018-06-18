@@ -1,6 +1,8 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *194* | *Total* | |
-| *Sem. 24* |=. *31* | *Sous-total* | |
+|  |=. *203* | *Total* | |
+| *Sem. 24* |=. *39* | *Sous-total* | |
+| 15.06.2018 |=. 3 | Administratif | Séance de travail avec tous les membres du groupe. Voir le PV pour plus d'informations <ul><li>Démonstration et validation des fonctionnalités/visuels</li><li>Choix d'un nouveau système d'indices (zone à conserver)</li><li>Choix d'ajout d'un didacticiel</li><li>Visuels menu et du niveau à modifier</li><li>Passage en revue des étapes restantes</li></ul>|
+| 15.06.2018 |=. 5 | Metadrive | <ul><li>Ajout d'un fond noir aux sous-titres</li><li>Placement HUD</li><li>Tests et ajustement de la vitesse/difficulté du jeu.</li><li>Préaparation de la séance : questions et validations</li></ul>|
 | 14.06.2018 |=. 1 | Administratif| Préparation de la séance du vendredi 15 juin. Questions, points à clarifier, nouveautés à présenter et tester. Et surtout éléments à valider. |
 | 14.06.2018 |=. 6 | Lecture | Lecture du livre "Clean Code" par Robert Cecil Martin. |
 | 14.06.2018 |=. 1 | Scrapping| <ul><li>Réflexion sur une façon d'uniformiser les durées des niveaux ainsi que les vitesses perçues en tenant en compte le fait que les distances entre les images dans Streetview ne sont pas les mêmes pour les trois parcours. => Même distance de parcours réel et même nombre d'images.</li><li>Scrapping des deux trajets connus avec la nouvelle méthode (headless browser).</li></ul>|
