@@ -1,6 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *211* | *Total* | |
-| *Sem. 25* |=. *8* | *Sous-total* | |
+|  |=. *217* | *Total* | |
+| *Sem. 25* |=. *16* | *Sous-total* | |
+| 19.06.2018 |=. 8 | Metadrive| <ul><li>Ajout du didacticiel lors du premier niveau joué (par session de jeu). Celui-ci indique les touches au joueur et disparaît définitivement lorsqu'une certaine vitesse est atteinte.</li><li>Modifications sur l'interface graphique : déplacement des composants, ajout de backgrounds noirs, nouveaux styles</li><li>Ajout d'un contrôle du temps d'une frame pour l'animation du menu.</li><li>Refactor mineur pour diminuer les répétitions.</li></ul>|
 | 18.06.2018 |=. 0.5 | Scrapping| <ul><li>Recherche pour essayer de désactiver les noms des rues depuis le scrapping. Il n'est apparemment pas possible de retirer les inscriptions des noms des rues, car celles-ci sont intégrées directement au canevas et donc indissociables de l'image.</li></ul> |
 | 18.06.2018 |=. 6.5 | Metadrive| <ul><li>Refonte du menu principal</li><li>Ajout de l'animation de Swann dans le menu</li><li>Mise en place du nouveau système d'indices. La zone rose n'est plus à la vitesse maximale et il est nécessaire de rester un certain temps à l'intérieur pour charger l'indice. Ce chargement est visuellement représenté par la partie rose se remplissant.</li><li>Modification de la façon d’interpréter la vitesse sur le dance pad. La vitesse de frappe finale est désormais une combinaison de la vitesse instantanée (sur 0.3s) et sur (~1s) afin de lisser le comportement.</li></ul>|
 | 18.06.2018 |=. 1 | Administratif | <ul><li>Rédaction du PV de la séance du 15 juin 2018.</li><li>Mise à jour des tâches.</li></ul> |
