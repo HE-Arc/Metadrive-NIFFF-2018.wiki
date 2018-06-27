@@ -1,6 +1,10 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *251.5* | *Total* | |
-| *Sem. 26* |=. *18* | *Sous-total* | |
+|  |=. *259.5* | *Total* | |
+| *Sem. 26* |=. *26* | *Sous-total* | |
+| 27.06.2018 |=. 3 | Déploiement | <ul><li>Amélioration de la procédure d'installation pour les laptops</li><li>Génération de tous les trajets au format BMP</li><li>Crop de la mention "Google" au bas des images</li><li>Amélioration du batch de démarrage du jeu de façon à ce que le jeu se relance automatiquement en cas de plantage de ce dernier.</li></ul>|
+| 27.06.2018 |=. 5 | Tests | <ul><li>Test de paramètrage du minuteur avec une heure à ON et une heure à OFF : Reste à tester si le paramétrage est bien quotidien</li><li>Test du minuteur connecté à une multiprise avec charge de ~450W : Semble OK</li><li>Test de la marche à suivre fournire par le SI afin de mettre l'autologon en place : Semble fonctionnel, à voir s'il y a un reset plus tard</li><li>Test des rallonges USB et du bon fonctionnement selon la distance : Longueur recommandée 5m. Aucun problème remarqué avec 10m de rallonge, nous n'aurons besoin que de 5m au maximum dans tous les cas.
+</li><li>Test de la procédure d'installation sur le second laptop</li><li>Test général d'une installation avec allumage/extinction par minuteur. Le laptop démarrent correctement et boot sur la session puis le script du jeu est lancé sur la TV en mode plein écran. Le jeu est jouable au dance pad et s'éteint correctement lorsque
+le courant est coupé.</li></ul>|
 | 26.06.2018 |=. 2.5 | Administratif| <ul><li>Organisation du déploiement en général</li><li>Email au service informatique concernant les laptops et leur réinitialisation automatique.</li><li>Email aux membres du groupes concernant certaines dernières interrogations à propos du déploiement.</li><li>Organisation du transport du matériel de Saint-Imier à Neuchâtel.</li></ul>|
 | 26.06.2018 |=. 4.5 | Metadrive| <ul><li>Tentative de correction des fuites mémoires avec Pympler</li><li>Conversion d'images en .BMP et tentative de loading dynamique dans Pygame afin de voir si le chargement est plus efficace qu'en .JPG : Le chargement passe de 90ms à 45ms !</li><li>Tests de l'application sur la télévision + configuration du laptop pour démarrage et lancement application.</li></ul>|
 | 26.06.2018 |=. 1 | Administratif| Séance de travail avec M. Grunenwald<ul><li>Mise au point sur l'avancée du projet</li><li>Récapitulation des étapes suivantes</li><li>Création d'un compte admin local sur un laptop</li></ul>|
