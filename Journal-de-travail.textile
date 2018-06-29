@@ -1,6 +1,10 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
 |  |=. *267.5* | *Total* | |
 | *Sem. 26* |=. *34* | *Sous-total* | |
+| 29.06.2018 |=. 2 | Documentation | <ul><li>Début du rassemblement des idées afin de créer une structure plus solide pour le rapport.</li></ul>|
+| 29.06.2018 |=. 3 | Tests | <ul><li>Nouveaux tests utilisateurs du programme : Le jeu semble un peu difficile à tenir pendant 6mn</li><li>Test du second laptop avec démarrage/extinction minuteur + test du jeu</li></ul>|
+| 29.06.2018 |=. 2 | Déploiement | <ul><li>Installation de GoogleDrive et TeamViewer sur les deux laptops</li><li>Test de prise en main à distance depuis TeamViewer.</li><li>Complétion du dossier de secours à déployer sur les laptops.</li></ul>|
+| 29.06.2018 |=. 1 | Adminstration | <ul><li>Organisation du matériel pour le déploiement</li></ul>|
 | 28.06.2018 |=. 5 | Tests | <ul><li>Test des deux laptops avec la dernière version du programme.</li><li>Test de l'installation ON/OFF avec le minuteur</li><li>Test de l'application par plusieurs personnes sur plusieurs niveaux : le jeu est peut-être un peu dur sur la fin des niveaux lorsque plusieurs indices ont été activés</li></ul>|
 | 28.06.2018 |=. 3 | Metadrive | <ul><li>Finalisation des sous-titres fr/en</li><li>Modification de l'extinction quand l'alimentation est coupée : un message de Windows faisait quitter le mode plein écran</li><li>Configuration des paramètres avec les valeurs finales et déploiement sur les deux laptops</li><li>Préparation d'un dossier contenant les documents non versionnés à distribuer sur les laptops.</li></ul>|
 | 27.06.2018 |=. 3 | Déploiement | <ul><li>Amélioration de la procédure d'installation pour les laptops</li><li>Génération de tous les trajets au format BMP</li><li>Crop de la mention "Google" au bas des images</li><li>Amélioration du batch de démarrage du jeu de façon à ce que le jeu se relance automatiquement en cas de plantage de ce dernier.</li></ul>|
