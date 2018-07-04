@@ -1,5 +1,13 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *276.5* | *Total* | |
+|  |=. *289* | *Total* | |
+| *Sem. 27* |=. *12.5* | *Sous-total* | |
+| 03.07.2018 |=. 3.5 | Documentation | <ul><li>Rassemblement des idées afin de créer une structure solide pour le rapport.</li><li>Début de l'écriture de certaines parties</li></ul>|
+| 03.07.2018 |=. 1 | Déploiement| <ul><li>Préparation et chargement du matériel dans la voiture pour Neuchâtel</li></ul>|
+| 02.07.2018 |=. 2 | Documentation | <ul><li>Rassemblement des idées afin de créer une structure solide pour le rapport.</li></ul>|
+| 02.07.2018 |=. 1 | Déploiement| <ul><li>Préparation et rassemblement du matériel à envoyer à Neuchâtel</li></ul>|
+| 02.07.2018 |=. 3 | Metadrive| <ul><li>Paramétrisation finale de l'application, cleaning du code et commentaires</li></ul>|
+| 02.07.2018 |=. 2 | Tests| <ul><li>Derniers tests et vérifications. Tests de prise en main à distance.</li></ul>|
+| 02.07.2018 |=. 1 | Administratif| Séance de travail avec Monsieur Grunenwald.<ul><li>Révisions de la semaine d'installation et des tâches</li><li>Présentation de la préparation au déploiement et des tests effectuées</li></ul>|
 | *Sem. 26* |=. *42* | *Sous-total* | |
 | 29.06.2018 |=. 2 | Documentation | <ul><li>Début du rassemblement des idées afin de créer une structure plus solide pour le rapport.</li></ul>|
 | 29.06.2018 |=. 3 | Tests | <ul><li>Nouveaux tests utilisateurs du programme : Le jeu semble un peu difficile à tenir pendant 6mn</li><li>Test du second laptop avec démarrage/extinction minuteur + test du jeu</li></ul>|
