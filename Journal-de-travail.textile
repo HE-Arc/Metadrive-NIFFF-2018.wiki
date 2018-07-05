@@ -1,6 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *289* | *Total* | |
-| *Sem. 27* |=. *12.5* | *Sous-total* | |
+|  |=. *295* | *Total* | |
+| *Sem. 27* |=. *18.5* | *Sous-total* | |
+| 04.07.2018 |=. 6 | Montage| <ul><li>Montage de l'installation sur le lieu du festival. Les dernières modifications seront apportées vendredi matin ainsi que le placement de la seconde télévision.</li></ul>|
 | 03.07.2018 |=. 3.5 | Documentation | <ul><li>Rassemblement des idées afin de créer une structure solide pour le rapport.</li><li>Début de l'écriture de certaines parties</li></ul>|
 | 03.07.2018 |=. 1 | Déploiement| <ul><li>Préparation et chargement du matériel dans la voiture pour Neuchâtel</li></ul>|
 | 02.07.2018 |=. 2 | Documentation | <ul><li>Rassemblement des idées afin de créer une structure solide pour le rapport.</li></ul>|
