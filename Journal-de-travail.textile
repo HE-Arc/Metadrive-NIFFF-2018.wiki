@@ -1,6 +1,8 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *295* | *Total* | |
-| *Sem. 27* |=. *18.5* | *Sous-total* | |
+|  |=. *308* | *Total* | |
+| *Sem. 27* |=. *31.5* | *Sous-total* | |
+| 06.07.2018 |=. 10 | Montage| <ul><li>Installation de la seconde TV</li><li>Paramétrage des TV</li><li>Installation des minuteurs et tests d'allumage-extinction</li><li>Placement et fixage des dancepads</li><li>Entretiens avec RTN et Michael Perret</li><li>Présentation de l'installation aux bénévoles</li></ul>|
+| 05.07.2018 |=. 3 | Documentation | <ul><li>Lecture des règles et conseils pour le TB sur la forge.</li><li>Fin de la structure du rapport</li><li>Début écriture rapport (planification)</li></ul>|
 | 04.07.2018 |=. 6 | Montage| <ul><li>Montage de l'installation sur le lieu du festival. Les dernières modifications seront apportées vendredi matin ainsi que le placement de la seconde télévision.</li></ul>|
 | 03.07.2018 |=. 3.5 | Documentation | <ul><li>Rassemblement des idées afin de créer une structure solide pour le rapport.</li><li>Début de l'écriture de certaines parties</li></ul>|
 | 03.07.2018 |=. 1 | Déploiement| <ul><li>Préparation et chargement du matériel dans la voiture pour Neuchâtel</li></ul>|
