@@ -1,5 +1,9 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
 |  |=. *308* | *Total* | |
+| *Sem. 28* |=. *14* | *Sous-total* | |
+| 11.07.2018 |=. 5 | Documentation | <ul><li>Passage à Neuchâtel pour une interview avec Canal Alpha</li><li>Documentation visuelle (photos, vidéos) de l'installation avec Swann et Manuel.</li><li>Écriture du rapport (conventions, matériel, ...)</li></ul>|
+| 10.07.2018 |=. 6 | Documentation | <ul><li>Écriture de la suite du rapport (intro, concept, planification, ...) </li></ul>|
+| 09.07.2018 |=. 3 | Documentation | <ul><li>Écriture des premières parties du rapport (abstract, intro, ...)</li></ul>|
 | *Sem. 27* |=. *31.5* | *Sous-total* | |
 | 06.07.2018 |=. 10 | Montage| <ul><li>Installation de la seconde TV</li><li>Paramétrage des TV</li><li>Installation des minuteurs et tests d'allumage-extinction</li><li>Placement et fixage des dancepads</li><li>Entretiens avec RTN et Michael Perret</li><li>Présentation de l'installation aux bénévoles</li></ul>|
 | 05.07.2018 |=. 3 | Documentation | <ul><li>Lecture des règles et conseils pour le TB sur la forge.</li><li>Fin de la structure du rapport</li><li>Début écriture rapport (planification)</li></ul>|
