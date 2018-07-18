@@ -1,6 +1,10 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *329* | *Total* | |
-| *Sem. 28* |=. *21* | *Sous-total* | |
+|  |=. *342* | *Total* | |
+| *Sem. 29* |=. *9.5* | *Sous-total* | |
+| 18.07.2018 |=. 7 | Documentation | <ul><li>Écriture de la suite du rapport (jeu, tests et validation, ...) </li></ul>|
+| 17.07.2018 |=. 2.5 | Documentation | <ul><li>Écriture de la suite du rapport (jeu, ...) </li></ul>|
+| *Sem. 28* |=. *24.5* | *Sous-total* | |
+| 13.07.2018 |=. 3.5 | Documentation | <ul><li>Écriture de la suite du rapport (récupération des images, ...) </li></ul>|
 | 12.07.2018 |=. 7 | Documentation | <ul><li>Écriture de la suite du rapport (Matériel, technologies, outils de travail, ...) </li></ul>|
 | 11.07.2018 |=. 5 | Documentation | <ul><li>Passage à Neuchâtel pour une interview avec Canal Alpha</li><li>Documentation visuelle (photos, vidéos) de l'installation avec Swann et Manuel.</li><li>Écriture du rapport (conventions, matériel, ...)</li></ul>|
 | 10.07.2018 |=. 6 | Documentation | <ul><li>Écriture de la suite du rapport (intro, concept, planification, ...) </li></ul>|
