@@ -1,6 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *351* | *Total* | |
-| *Sem. 29* |=. *18.5* | *Sous-total* | |
+|  |=. *354* | *Total* | |
+| *Sem. 29* |=. *21.5* | *Sous-total* | |
+| 20.07.2018 |=. 3 | Documentation | <ul><li>Correction rapport selon recommandations</li><li>Mails, préparations rendu</li><li>Renseignement affiche</li></ul>|
 | 19.07.2018 |=. 9 | Documentation | <ul><li>Écriture de la suite du rapport (problèmes et améliorations, retour sur le NIFFF, conclusion, corrections selon commentaires, relecture, ...) </li></ul>|
 | 18.07.2018 |=. 7 | Documentation | <ul><li>Écriture de la suite du rapport (jeu, tests et validation, ...) </li></ul>|
 | 17.07.2018 |=. 2.5 | Documentation | <ul><li>Écriture de la suite du rapport (jeu, ...) </li></ul>|
