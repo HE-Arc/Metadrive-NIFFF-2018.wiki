@@ -1,5 +1,8 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *354* | *Total* | |
+|  |=. *368* | *Total* | |
+| *Sem. 30* |=. *14* | *Sous-total* | |
+| 25.07.2018 |=. 8 | Rendu| <ul><li>Préparation et vérification de tous les documents à rendre</li><li>Préparation et vérification du code à rendre</li><li>Écriture des readme et marches à suivre pour le rendu.</li><li>Préparation de l'archive pour l'expert et les mandants.</li></ul>|
+| 23.07.2018 |=. 6 | Documentation | <ul><li>Réalisation de l'affiche</li><li>Partie bibliographie du rapport</li><li>Finalisation du rapport</li></ul>|
 | *Sem. 29* |=. *21.5* | *Sous-total* | |
 | 20.07.2018 |=. 3 | Documentation | <ul><li>Correction rapport selon recommandations</li><li>Mails, préparations rendu</li><li>Renseignement affiche</li></ul>|
 | 19.07.2018 |=. 9 | Documentation | <ul><li>Écriture de la suite du rapport (problèmes et améliorations, retour sur le NIFFF, conclusion, corrections selon commentaires, relecture, ...) </li></ul>|
