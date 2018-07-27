@@ -1,6 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *368* | *Total* | |
-| *Sem. 30* |=. *14* | *Sous-total* | |
+|  |=. *371* | *Total* | |
+| *Sem. 30* |=. *17* | *Sous-total* | |
+| 27.07.2018 |=. 3 | Rendu | <ul><li>Rendu final sur le réseau de l'école</li><li>Préparation et envoi de l'archive à l'expert et aux participants du projet.</li></ul>|
 | 25.07.2018 |=. 8 | Rendu| <ul><li>Préparation et vérification de tous les documents à rendre</li><li>Préparation et vérification du code à rendre</li><li>Écriture des readme et marches à suivre pour le rendu.</li><li>Préparation de l'archive pour l'expert et les mandants.</li></ul>|
 | 23.07.2018 |=. 6 | Documentation | <ul><li>Réalisation de l'affiche</li><li>Partie bibliographie du rapport</li><li>Finalisation du rapport</li></ul>|
 | *Sem. 29* |=. *21.5* | *Sous-total* | |
